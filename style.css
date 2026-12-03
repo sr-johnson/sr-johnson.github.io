@@ -228,6 +228,13 @@ h2 {
     margin-bottom: 20px;
 }
 
+.hero-sub {
+    margin: -8px 0 18px;
+    color: #5eead4;
+    font-size: clamp(1.15rem, 2vw, 1.4rem);
+    font-weight: 600;
+}
+
 .lead {
     max-width: 560px;
     color: #cbd5e1;
