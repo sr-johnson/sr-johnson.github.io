@@ -1,153 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Launch your product faster with a modern platform that is simple, powerful, and built for growth." />
-  <title>BrandName – Build Something Amazing</title>
-  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)" />
-  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
-  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap)" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephen Johnson | IT Support and Systems</title>
+    <meta name="description" content="Stephen Johnson, Philadelphia IT professional with over a decade of experience in help desk, endpoint, network, AV and access control support.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header id="site-header">
-    <a href="#top" class="logo">Brand<span>Name</span></a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="logo" aria-label="Back to top">
+                <span class="logo-mark">SJ</span>
+                <span class="logo-text">Stephen Johnson</span>
+            </a>
 
-    <nav id="nav" aria-label="Primary">
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
-    </nav>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
 
-    <div class="header-actions">
-      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
-      <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="hero-content">
-        <span class="badge">🚀 Now in public beta</span>
-        <h1>Build Something <span class="gradient-text">Amazing</span></h1>
-        <p>
-          Launch your product faster with our modern platform.
-          Simple, powerful, and built for growth.
-        </p>
-        <div class="hero-buttons">
-          <a href="#contact" class="btn btn-primary">Get Started</a>
-          <a href="#features" class="btn btn-ghost">Learn More</a>
+            <nav id="site-nav" class="site-nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </nav>
         </div>
-      </div>
-    </section>
+    </header>
 
-    <section class="stats">
-      <div class="stat reveal"><strong data-count="12000" data-suffix="+">0</strong><span>Happy customers</span></div>
-      <div class="stat reveal"><strong data-count="99" data-suffix="%">0</strong><span>Uptime</span></div>
-      <div class="stat reveal"><strong data-count="45" data-suffix="+">0</strong><span>Countries</span></div>
-      <div class="stat reveal"><strong data-count="24" data-suffix="/7">0</strong><span>Support</span></div>
-    </section>
+    <main id="top">
 
-    <section class="features section" id="features">
-      <h2 class="section-title reveal">Why Choose Us?</h2>
-      <p class="section-sub reveal">Everything you need to ship quickly and scale confidently.</p>
-      <div class="feature-grid">
-        <div class="card reveal">
-          <div class="card-icon">⚡</div>
-          <h3>Fast</h3>
-          <p>Optimized for speed and performance at every layer.</p>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">🔒</div>
-          <h3>Secure</h3>
-          <p>Your data is always protected with modern encryption.</p>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">📈</div>
-          <h3>Scalable</h3>
-          <p>Grow your business without limits or surprises.</p>
-        </div>
-      </div>
-    </section>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">IT Support &amp; Systems &middot; Philadelphia, PA</p>
+                    <h1>I keep the tech running so people can get their work done.</h1>
+                    <p class="lead">
+                        IT professional with over ten years of experience supporting schools and
+                        organizations. Help desk, endpoints, networks, and the AV and security
+                        systems in between.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Get in touch</a>
+                        <a href="#experience" class="btn btn-ghost">See my experience</a>
+                    </div>
+                    <ul class="hero-stats">
+                        <li><strong>10+</strong><span>years in IT</span></li>
+                        <li><strong>A+</strong><span>CompTIA, in progress</span></li>
+                        <li><strong>PHL</strong><span>open to on-site roles</span></li>
+                    </ul>
+                </div>
 
-    <section class="pricing section alt" id="pricing">
-      <h2 class="section-title reveal">Simple Pricing</h2>
-      <p class="section-sub reveal">Start free. Upgrade when you're ready.</p>
-      <div class="price-grid">
-        <div class="price-card reveal">
-          <h3>Starter</h3>
-          <p class="price">$0<small>/mo</small></p>
-          <ul><li>1 project</li><li>Community support</li><li>Basic analytics</li></ul>
-          <a href="#contact" class="btn btn-outline">Start Free</a>
-        </div>
-        <div class="price-card featured reveal">
-          <span class="popular">Most popular</span>
-          <h3>Pro</h3>
-          <p class="price">$19<small>/mo</small></p>
-          <ul><li>Unlimited projects</li><li>Priority support</li><li>Advanced analytics</li></ul>
-          <a href="#contact" class="btn btn-primary">Get Pro</a>
-        </div>
-        <div class="price-card reveal">
-          <h3>Team</h3>
-          <p class="price">$49<small>/mo</small></p>
-          <ul><li>Everything in Pro</li><li>Team roles</li><li>SSO &amp; audit logs</li></ul>
-          <a href="#contact" class="btn btn-outline">Contact Sales</a>
-        </div>
-      </div>
-    </section>
+                <div class="terminal" aria-label="Terminal summary">
+                    <div class="terminal-bar">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="terminal-title">stephen@phl ~</span>
+                    </div>
+                    <pre class="terminal-body" id="terminal"><code><span class="prompt">$</span> whoami
+stephen-johnson
 
-    <section class="testimonials section" id="reviews">
-      <h2 class="section-title reveal">What Customers Say</h2>
-      <div class="testimonial reveal" aria-live="polite">
-        <p id="testimonial-text">"This platform transformed our business!"</p>
-        <p id="testimonial-author" class="author">— Alex R., Founder</p>
-      </div>
-      <div class="dots" id="testimonial-dots" role="tablist" aria-label="Testimonials"></div>
-    </section>
+<span class="prompt">$</span> cat focus.txt
+help desk / endpoints / networking
+AV systems / access control / cameras
 
-    <section class="faq section alt" id="faq">
-      <h2 class="section-title reveal">Frequently Asked Questions</h2>
-      <div class="faq-list">
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false">How quickly can I get started?<span>+</span></button>
-          <div class="faq-a"><p>Most customers are up and running in under ten minutes.</p></div>
+<span class="prompt">$</span> status --current
+Per Scholas: Healthcare IT Technician
+CompTIA A+ prep, graduating Mar 2027
+
+<span class="prompt">$</span> ping recruiter
+Reply from stephen: ready to work<span class="cursor"></span></code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container about-grid reveal">
+                <div>
+                    <p class="section-label">About</p>
+                    <h2>Practical, patient, and comfortable owning the whole stack.</h2>
+                </div>
+                <div class="about-copy">
+                    <p>
+                        I spent most of my career as the person people call when something stops
+                        working. As Associate Director of Technology at Bishop Eustace Preparatory
+                        School, that meant everything from laptops and accounts to the door badge
+                        system, security cameras, and the projector in a classroom five minutes
+                        before the bell.
+                    </p>
+                    <p>
+                        I'm now sharpening my fundamentals in Per Scholas's Healthcare IT Technician
+                        program and looking for a full-time role where I can support users, keep
+                        systems healthy, and keep learning.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="section-label">Skills</p>
+                    <h2>What I bring to a team</h2>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 5h16v10H4zM8 19h8M12 15v4"/></svg>
+                        </div>
+                        <h3>End-user support</h3>
+                        <p>Troubleshooting Windows and Mac devices, user accounts, printers, and peripherals with clear communication.</p>
+                        <ul class="tags"><li>Windows</li><li>macOS</li><li>Help desk</li></ul>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg>
+                        </div>
+                        <h3>Networking</h3>
+                        <p>Keeping wired and wireless networks running for a busy campus, and tracking down connectivity issues.</p>
+                        <ul class="tags"><li>TCP/IP</li><li>DNS</li><li>Wi-Fi</li></ul>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="1"/><rect x="4" y="14" width="16" height="6" rx="1"/><path d="M8 7h.01M8 17h.01"/></svg>
+                        </div>
+                        <h3>Systems &amp; self-hosting</h3>
+                        <p>Running containerized services at home, including reverse proxies, dynamic DNS, and permissions fixes.</p>
+                        <ul class="tags"><li>Docker</li><li>Nginx Proxy Manager</li><li>Windows 11</li></ul>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+                        </div>
+                        <h3>Security &amp; AV systems</h3>
+                        <p>Supporting badge access control, security cameras, projectors, and classroom audio.</p>
+                        <ul class="tags"><li>Access control</li><li>Cameras</li><li>AV</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="section-label">Experience</p>
+                    <h2>Where I've worked and trained</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="badge badge-live">Current</span>
+                            <span>Nov 2026 to Mar 2027</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Healthcare IT Technician Program</h3>
+                            <p class="org">Per Scholas &middot; OIC Philadelphia</p>
+                            <ul>
+                                <li>Full-time technical training focused on IT support in healthcare settings.</li>
+                                <li>Preparing for the CompTIA A+ certification.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span>Contract</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>IT Support Specialist</h3>
+                            <p class="org">Medical Education Teaching Association (META)</p>
+                            <ul>
+                                <li>Provided hands-on technical support to staff and their equipment.</li>
+                                <li>Resolved hardware, software, and account issues to keep work moving.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span>Full time</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Associate Director of Technology</h3>
+                            <p class="org">Bishop Eustace Preparatory School &middot; Pennsauken, NJ</p>
+                            <ul>
+                                <li>Supported faculty, staff, and students across devices, accounts, and the campus network.</li>
+                                <li>Managed door badge access control and the security camera system.</li>
+                                <li>Maintained classroom projectors and speakers so teaching wasn't interrupted.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section section-alt" id="projects">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="section-label">Projects</p>
+                    <h2>Things I've built on my own time</h2>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project reveal">
+                        <p class="project-kicker">Home lab</p>
+                        <h3>Self-hosted media server</h3>
+                        <p>
+                            A media server running in Docker Desktop on Windows 11, with a request app
+                            exposed through Nginx Proxy Manager and DuckDNS. I migrated it from a
+                            deprecated container image to the official Seerr image and fixed the
+                            permissions and 502 gateway errors along the way.
+                        </p>
+                        <ul class="tags"><li>Docker</li><li>Reverse proxy</li><li>Dynamic DNS</li></ul>
+                    </article>
+
+                    <article class="project reveal">
+                        <p class="project-kicker">In progress</p>
+                        <h3>Rack-mounted server rebuild</h3>
+                        <p>
+                            Planning a low-budget rack build that reuses existing hardware: an Intel
+                            i5 platform, 12 hard drives, and an NVMe drive from a previous server.
+                        </p>
+                        <ul class="tags"><li>Hardware</li><li>Storage</li><li>Budgeting</li></ul>
+                    </article>
+
+                    <article class="project reveal">
+                        <p class="project-kicker">This site</p>
+                        <h3>Portfolio on GitHub Pages</h3>
+                        <p>
+                            Hand-written HTML, CSS, and JavaScript, hosted free on GitHub Pages.
+                            No frameworks, fast to load, and works on phones.
+                        </p>
+                        <a class="text-link" href="https://github.com/sr-johnson/stephen-johnson.github.io" target="_blank" rel="noopener">View the source &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+            <div class="container contact-inner reveal">
+                <p class="section-label light">Contact</p>
+                <h2>Looking for a reliable IT hire in the Philadelphia area?</h2>
+                <p>I'm open to full-time help desk, desktop support, and IT technician roles. I usually reply within a day.</p>
+                <div class="hero-actions center">
+                    <a href="mailto:stephen.johnson70@gmail.com" class="btn btn-primary">Email me</a>
+                    <a href="https://github.com/sr-johnson" class="btn btn-ghost light" target="_blank" rel="noopener">GitHub</a>
+                    <!-- Add your LinkedIn here:
+                    <a href="https://www.linkedin.com/in/YOUR-NAME" class="btn btn-ghost light" target="_blank" rel="noopener">LinkedIn</a>
+                    -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Stephen Johnson</p>
+            <a href="#top">Back to top &uarr;</a>
         </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false">Is there a free trial?<span>+</span></button>
-          <div class="faq-a"><p>Yes. The Starter plan is free forever, and Pro includes a 14-day trial.</p></div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-q" aria-expanded="false">Can I cancel anytime?<span>+</span></button>
-          <div class="faq-a"><p>Absolutely. There are no contracts and no cancellation fees.</p></div>
-        </div>
-      </div>
-    </section>
+    </footer>
 
-    <section class="cta" id="contact">
-      <div class="cta-inner">
-        <h2 class="reveal">Ready to Get Started?</h2>
-        <p class="reveal">Join thousands of happy customers. Leave your email and we'll be in touch.</p>
-        <form id="signup-form" class="signup reveal" novalidate>
-          <input type="email" id="email" placeholder="you@example.com" aria-label="Email address" required />
-          <button type="submit" class="btn btn-light">Start Free Trial</button>
-        </form>
-        <p id="form-message" class="form-message" role="status"></p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; <span id="year">2026</span> BrandName. All Rights Reserved.</p>
-  </footer>
-
-  <button id="back-to-top" aria-label="Back to top">↑</button>
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
