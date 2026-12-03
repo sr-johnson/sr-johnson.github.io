@@ -144,16 +144,6 @@ body {
   background: #000;
 }
 
-.video-placeholder {
-  display: grid;
-  place-items: center;
-  max-width: 640px;
-  aspect-ratio: 16 / 9;
-  border: 2px dashed #c5cfdb;
-  border-radius: 6px;
-  color: #666;
-}
-
 img, video {
   max-width: 100%;
   height: auto;
