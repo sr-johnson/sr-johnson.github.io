@@ -1,286 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stephen Johnson | IT Skills and Projects</title>
-    <meta name="description" content="Stephen Johnson, Philadelphia IT professional with over a decade of experience in help desk, endpoint, network, AV and access control support.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stephen Johnson | IT Support</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="hero">
+    <div class="logo">SJ</div>
+    <h1>Stephen Johnson</h1>
+    <p>IT professional in Philadelphia with over ten years of experience in help desk, networking, and systems support. This page is where I share my work from the Per Scholas IT program.</p>
+    <a href="mailto:stephen.johnson70@gmail.com" class="button">Get in Touch</a>
+  </header>
 
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="#top" class="logo" aria-label="Back to top">
-                <span class="logo-mark">SJ</span>
-                <span class="logo-text">Stephen Johnson</span>
-            </a>
+  <section class="features">
+    <div class="feature">
+      <h2>End-User Support</h2>
+      <p>Troubleshooting computers, accounts, and printers, and explaining fixes in plain language.</p>
+    </div>
+    <div class="feature">
+      <h2>Networking</h2>
+      <p>Keeping wired and wireless networks running and tracking down connection problems.</p>
+    </div>
+    <div class="feature">
+      <h2>Systems</h2>
+      <p>Running a home lab with Docker, a reverse proxy, and self-hosted services.</p>
+    </div>
+  </section>
 
-            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-                <span></span><span></span><span></span>
-            </button>
+  <footer>&copy; <span id="year">2026</span> Stephen Johnson</footer>
 
-            <nav id="site-nav" class="site-nav">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact" class="nav-cta">Contact</a>
-            </nav>
-        </div>
-    </header>
-
-    <main id="top">
-
-        <!-- Hero -->
-        <section class="hero">
-            <div class="container hero-grid">
-                <div class="hero-copy">
-                    <p class="eyebrow">IT Support &amp; Systems &middot; Philadelphia, PA</p>
-                    <h1>Stephen Johnson</h1>
-                    <p class="hero-sub">IT support, systems, and networking.</p>
-                    <p class="lead">
-                        Over ten years of hands-on IT work, from help desk and endpoints to
-                        networks, AV, and physical security systems. This site collects the
-                        skills I use and the projects I build.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#skills" class="btn btn-primary">View skills</a>
-                        <a href="#projects" class="btn btn-ghost">See projects</a>
-                    </div>
-                    <ul class="hero-stats">
-                        <li><strong>10+</strong><span>years in IT</span></li>
-                        <li><strong>A+</strong><span>CompTIA, in progress</span></li>
-                        <li><strong>3</strong><span>self-hosted projects</span></li>
-                    </ul>
-                </div>
-
-                <div class="terminal" aria-label="Terminal summary">
-                    <div class="terminal-bar">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                        <span class="terminal-title">stephen@phl ~</span>
-                    </div>
-                    <pre class="terminal-body" id="terminal"><code><span class="prompt">$</span> whoami
-stephen-johnson
-
-<span class="prompt">$</span> cat focus.txt
-help desk / endpoints / networking
-AV systems / access control / cameras
-
-<span class="prompt">$</span> status --current
-Per Scholas: Healthcare IT Technician
-CompTIA A+ prep, graduating Mar 2027
-
-<span class="prompt">$</span> docker ps --format "{{.Names}}"
-seerr
-nginx-proxy-manager
-duckdns<span class="cursor"></span></code></pre>
-                </div>
-            </div>
-        </section>
-
-        <!-- About -->
-        <section class="section" id="about">
-            <div class="container about-grid reveal">
-                <div>
-                    <p class="section-label">About</p>
-                    <h2>A generalist who likes knowing how the whole system fits together.</h2>
-                </div>
-                <div class="about-copy">
-                    <p>
-                        I spent most of my career as the person people call when something stops
-                        working. As Associate Director of Technology at Bishop Eustace Preparatory
-                        School, that meant everything from laptops and accounts to the door badge
-                        system, security cameras, and the projector in a classroom five minutes
-                        before the bell.
-                    </p>
-                    <p>
-                        Outside of work I run a home lab with containerized services, a reverse
-                        proxy, and dynamic DNS. I'm currently in Per Scholas's Healthcare IT
-                        Technician program and working toward my CompTIA A+.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="section section-alt" id="skills">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="section-label">Skills</p>
-                    <h2>What I work with</h2>
-                </div>
-
-                <div class="card-grid">
-                    <article class="card reveal">
-                        <div class="card-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><path d="M4 5h16v10H4zM8 19h8M12 15v4"/></svg>
-                        </div>
-                        <h3>End-user support</h3>
-                        <p>Troubleshooting Windows and Mac devices, user accounts, printers, and peripherals with clear communication.</p>
-                        <ul class="tags"><li>Windows</li><li>macOS</li><li>Help desk</li></ul>
-                    </article>
-
-                    <article class="card reveal">
-                        <div class="card-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg>
-                        </div>
-                        <h3>Networking</h3>
-                        <p>Keeping wired and wireless networks running for a busy campus, and tracking down connectivity issues.</p>
-                        <ul class="tags"><li>TCP/IP</li><li>DNS</li><li>Wi-Fi</li></ul>
-                    </article>
-
-                    <article class="card reveal">
-                        <div class="card-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="1"/><rect x="4" y="14" width="16" height="6" rx="1"/><path d="M8 7h.01M8 17h.01"/></svg>
-                        </div>
-                        <h3>Systems &amp; self-hosting</h3>
-                        <p>Running containerized services at home, including reverse proxies, dynamic DNS, and permissions fixes.</p>
-                        <ul class="tags"><li>Docker</li><li>Nginx Proxy Manager</li><li>Windows 11</li></ul>
-                    </article>
-
-                    <article class="card reveal">
-                        <div class="card-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-                        </div>
-                        <h3>Security &amp; AV systems</h3>
-                        <p>Supporting badge access control, security cameras, projectors, and classroom audio.</p>
-                        <ul class="tags"><li>Access control</li><li>Cameras</li><li>AV</li></ul>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience -->
-        <section class="section" id="experience">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="section-label">Experience</p>
-                    <h2>Where I've applied these skills</h2>
-                </div>
-
-                <ol class="timeline">
-                    <li class="timeline-item reveal">
-                        <div class="timeline-meta">
-                            <span class="badge badge-live">Current</span>
-                            <span>Nov 2026 to Mar 2027</span>
-                        </div>
-                        <div class="timeline-body">
-                            <h3>Healthcare IT Technician Program</h3>
-                            <p class="org">Per Scholas &middot; OIC Philadelphia</p>
-                            <ul>
-                                <li>Full-time technical training focused on IT support in healthcare settings.</li>
-                                <li>Preparing for the CompTIA A+ certification.</li>
-                            </ul>
-                        </div>
-                    </li>
-
-                    <li class="timeline-item reveal">
-                        <div class="timeline-meta">
-                            <span>Contract</span>
-                        </div>
-                        <div class="timeline-body">
-                            <h3>IT Support Specialist</h3>
-                            <p class="org">Medical Education Teaching Association (META)</p>
-                            <ul>
-                                <li>Provided hands-on technical support to staff and their equipment.</li>
-                                <li>Resolved hardware, software, and account issues to keep work moving.</li>
-                            </ul>
-                        </div>
-                    </li>
-
-                    <li class="timeline-item reveal">
-                        <div class="timeline-meta">
-                            <span>Full time</span>
-                        </div>
-                        <div class="timeline-body">
-                            <h3>Associate Director of Technology</h3>
-                            <p class="org">Bishop Eustace Preparatory School &middot; Pennsauken, NJ</p>
-                            <ul>
-                                <li>Supported faculty, staff, and students across devices, accounts, and the campus network.</li>
-                                <li>Managed door badge access control and the security camera system.</li>
-                                <li>Maintained classroom projectors and speakers.</li>
-                            </ul>
-                        </div>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- Projects -->
-        <section class="section section-alt" id="projects">
-            <div class="container">
-                <div class="section-head reveal">
-                    <p class="section-label">Projects</p>
-                    <h2>Home lab and personal builds</h2>
-                </div>
-
-                <div class="project-grid">
-                    <article class="project reveal">
-                        <p class="project-kicker">Home lab</p>
-                        <h3>Self-hosted media server</h3>
-                        <p>
-                            A media server running in Docker Desktop on Windows 11, with a request app
-                            exposed through Nginx Proxy Manager and DuckDNS. I migrated it from a
-                            deprecated container image to the official Seerr image and fixed the
-                            permissions and 502 gateway errors along the way.
-                        </p>
-                        <ul class="tags"><li>Docker</li><li>Reverse proxy</li><li>Dynamic DNS</li></ul>
-                    </article>
-
-                    <article class="project reveal">
-                        <p class="project-kicker">In progress</p>
-                        <h3>Rack-mounted server rebuild</h3>
-                        <p>
-                            Planning a low-budget rack build that reuses existing hardware: an Intel
-                            i5 platform, 12 hard drives, and an NVMe drive from a previous server.
-                        </p>
-                        <ul class="tags"><li>Hardware</li><li>Storage</li><li>Budgeting</li></ul>
-                    </article>
-
-                    <article class="project reveal">
-                        <p class="project-kicker">This site</p>
-                        <h3>Portfolio on GitHub Pages</h3>
-                        <p>
-                            Hand-written HTML, CSS, and JavaScript, hosted free on GitHub Pages.
-                            No frameworks, fast to load, and works on phones.
-                        </p>
-                        <a class="text-link" href="https://github.com/sr-johnson/stephen-johnson.github.io" target="_blank" rel="noopener">View the source &rarr;</a>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section class="contact" id="contact">
-            <div class="container contact-inner reveal">
-                <p class="section-label light">Contact</p>
-                <h2>Want to talk tech?</h2>
-                <p>Questions about a project, or something you'd like to compare notes on? Reach out.</p>
-                <div class="hero-actions center">
-                    <a href="mailto:stephen.johnson70@gmail.com" class="btn btn-primary">Email me</a>
-                    <a href="https://github.com/sr-johnson" class="btn btn-ghost light" target="_blank" rel="noopener">GitHub</a>
-                    <!-- Add your LinkedIn here:
-                    <a href="https://www.linkedin.com/in/YOUR-NAME" class="btn btn-ghost light" target="_blank" rel="noopener">LinkedIn</a>
-                    -->
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>&copy; <span id="year">2026</span> Stephen Johnson</p>
-            <a href="#top">Back to top &uarr;</a>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
