@@ -1,23 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Landing Page</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="hero">
-    <img src="images/logo.png" alt="Company logo" class="logo">
-    <h1>Your Headline Goes Here</h1>
-    <p>One or two sentences that explain what you offer and why it matters.</p>
-    <a href="mailto:stephen.johnson70@gmail.com" class="button">Get in Touch</a>
-  </header>
-  <section class="features">
-    <div><h2>Feature One</h2><p>Short description.</p></div>
-    <div><h2>Feature Two</h2><p>Short description.</p></div>
-    <div><h2>Feature Three</h2><p>Short description.</p></div>
-  </section>
-  <footer>© 2026 Stephen Robert Johnson</footer>
-</body>
-</html
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            line-height:1.6;
+            color:#333;
+        }
+
+        /* Header */
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 10%;
+            background:white;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+            position:sticky;
+            top:0;
+        }
+
+        .logo{
+            font-size:24px;
+            font-weight:bold;
+            color:#4F46E5;
+        }
+
+        nav a{
+            margin-left:20px;
+            text-decoration:none;
+            color:#333;
+            font-weight:500;
+        }
+
+        /* Hero Section */
+        .hero{
+            min-height:90vh;
+            display:flex;
+            align-items
