@@ -5,57 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Stephen Johnson, IT professional in Philadelphia. Help desk, networking, and systems support, plus work from the Per Scholas IT program.">
   <title>Stephen Johnson | IT Support</title>
-  <link rel="stylesheet" href="style.css?v=8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=9">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <header class="hero">
-    <img src="images/profile.jpg" alt="Photo of Stephen Johnson" class="profile-photo" width="160" height="160">
-    <h1>Stephen Johnson</h1>
-    <p>IT professional in Philadelphia with over ten years of experience in help desk, networking, and systems support. This page is where I share my work from the Per Scholas IT program.</p>
-    <a href="mailto:stephen.johnson70@gmail.com" class="button">Get in Touch</a>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <nav class="topbar" aria-label="Main">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">Stephen Johnson</a>
+      <div class="nav-links">
+        <a href="#skills">Skills</a>
+        <a href="#classwork">Class Work</a>
+        <a href="mailto:stephen.johnson70@gmail.com">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container hero-inner">
+      <img src="images/profile.jpg" alt="Photo of Stephen Johnson" class="profile-photo" width="200" height="200">
+      <div class="hero-text">
+        <p class="eyebrow">IT Support Specialist &middot; Philadelphia, PA</p>
+        <h1>Stephen Johnson</h1>
+        <p class="bio">IT professional with over ten years of experience in help desk, networking, and systems support. This page is where I share my work from the Per Scholas IT program.</p>
+        <div class="actions">
+          <a href="mailto:stephen.johnson70@gmail.com" class="button button-primary">Get in Touch</a>
+          <a href="https://github.com/sr-johnson" class="button button-secondary">GitHub</a>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="features">
-      <div class="feature">
-        <h2>End-User Support</h2>
-        <p>Troubleshooting computers, accounts, and printers, and explaining fixes in plain language.</p>
-      </div>
-      <div class="feature">
-        <h2>Networking</h2>
-        <p>Keeping wired and wireless networks running and tracking down connection problems.</p>
-      </div>
-      <div class="feature">
-        <h2>Systems</h2>
-        <p>Running a home lab with Docker, a reverse proxy, and self-hosted services.</p>
+  <main id="main">
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-label">What I do</p>
+        <h2 id="skills-title">Skills</h2>
+
+        <div class="features">
+          <article class="feature">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            <h3>End-User Support</h3>
+            <p>Troubleshooting computers, accounts, and printers, and explaining fixes in plain language.</p>
+          </article>
+          <article class="feature">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg>
+            <h3>Networking</h3>
+            <p>Keeping wired and wireless networks running and tracking down connection problems.</p>
+          </article>
+          <article class="feature">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6" rx="1"/><rect x="4" y="14" width="16" height="6" rx="1"/><path d="M8 7h.01M8 17h.01"/></svg>
+            <h3>Systems</h3>
+            <p>Running a home lab with Docker, a reverse proxy, and self-hosted services.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="classwork" aria-labelledby="classwork-title">
-      <h2 id="classwork-title">Class Work</h2>
-      <p class="section-intro">Assignments from the Per Scholas IT Support program.</p>
+    <section class="section section-alt" id="classwork" aria-labelledby="classwork-title">
+      <div class="container">
+        <p class="section-label">Per Scholas IT Support</p>
+        <h2 id="classwork-title">Class Work</h2>
 
-      <article class="project">
-        <h3>Know Your Driver Kit</h3>
-        <p>Group lab: we explained every part of a precision driver kit and demonstrated 15 bits, from Phillips to Pentalobe, including where an IT technician runs into each screw type.</p>
-
-        <figure>
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/iP7EdyynyLM"
-            title="Know Your Driver Kit: 15 screwdriver bits explained"
-            width="640" height="360"
-            loading="lazy"
-            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen></iframe>
-        </figure>
-      </article>
+        <article class="project">
+          <div class="project-text">
+            <p class="project-meta">Group lab &middot; December 2026</p>
+            <h3>Know Your Driver Kit</h3>
+            <p>We explained every part of a precision driver kit and demonstrated 15 bits, from Phillips to Pentalobe, including where an IT technician runs into each screw type.</p>
+            <ul class="tags">
+              <li>Hardware</li>
+              <li>Tools</li>
+              <li>Video</li>
+            </ul>
+          </div>
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/iP7EdyynyLM"
+              title="Know Your Driver Kit: 15 screwdriver bits explained"
+              width="640" height="360"
+              loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 
-  <footer>&copy; <span id="year">2026</span> Stephen Johnson</footer>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Stephen Johnson</p>
+      <div class="footer-links">
+        <a href="mailto:stephen.johnson70@gmail.com">Email</a>
+        <a href="https://github.com/sr-johnson">GitHub</a>
+      </div>
+    </div>
+  </footer>
 
-  <script src="script.js?v=8"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>
