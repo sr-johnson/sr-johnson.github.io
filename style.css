@@ -190,6 +190,16 @@ a:focus-visible {
   color: var(--accent-hover);
 }
 
+/* For white backgrounds, where the amber outline is hard to read */
+.button-outline {
+  border: 1px solid var(--navy);
+  color: var(--navy);
+}
+
+.button-outline:hover {
+  background: #e8eef5;
+}
+
 /* ---------- Sections ---------- */
 
 .section {
@@ -341,6 +351,33 @@ a:focus-visible {
   background: #fff;
   border: 1px solid var(--border);
   border-radius: var(--radius);
+}
+
+.project + .project {
+  margin-top: 24px;
+}
+
+.project .actions {
+  justify-content: flex-start;
+  margin-top: 24px;
+}
+
+.project-shot {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.project-shot:hover {
+  border-color: #c8d3df;
+  box-shadow: 0 8px 24px rgba(30, 58, 95, 0.12);
+}
+
+.project-shot img {
+  display: block;
+  width: 100%;
 }
 
 .project-meta {
