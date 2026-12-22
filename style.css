@@ -340,6 +340,30 @@ a:focus-visible {
   color: #1d6b3d;
 }
 
+.cred-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cred-badge {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+}
+
+.cred-list .cred-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.cred-links a {
+  color: var(--navy);
+  font-weight: 600;
+}
+
 /* ---------- Class work ---------- */
 
 .project {
